@@ -369,7 +369,7 @@ export const ServiceRequestForm: React.FC = () => {
                 onClick={() => setFormData({ ...formData, preferredContactMethod: 'Phone Call' })}
                 className={`py-2.5 px-3 rounded-xl text-xs font-bold border flex items-center justify-center space-x-1.5 transition ${
                   formData.preferredContactMethod === 'Phone Call'
-                    ? 'bg-indigo-50 text-indigo-700 border-indigo-300 ring-2 ring-indigo-100'
+                    ? 'bg-teal-50 text-teal-700 border-teal-300 ring-2 ring-teal-100'
                     : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                 }`}
               >

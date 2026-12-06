@@ -74,7 +74,7 @@ export const FAQPage: React.FC = () => {
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition ${
                     selectedCategory === cat
-                      ? 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white'
+                      ? 'bg-gradient-to-r from-teal-700 to-teal-500 text-white'
                       : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                   }`}
                 >
@@ -107,7 +107,7 @@ export const FAQPage: React.FC = () => {
           )}
 
           {/* Bottom Help Box */}
-          <div className="mt-14 p-8 rounded-3xl bg-[#0B0F19] border border-white/[0.08] text-white text-center">
+          <div className="mt-14 p-8 rounded-3xl bg-[#091316] border border-white/[0.08] text-white text-center">
             <h3 className="text-xl font-bold font-display">Still Have a Question?</h3>
             <p className="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto mt-1">
               Owner <strong>{BUSINESS_CONFIG.owner}</strong> and our staff will be glad to assist with any query.

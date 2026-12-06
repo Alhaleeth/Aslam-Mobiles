@@ -94,12 +94,12 @@ export const ContactPage: React.FC = () => {
 
                 <div className="space-y-3.5 text-xs text-slate-700">
                   <div className="flex items-start space-x-3">
-                    <div className="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center shrink-0">
                       <Phone className="w-4 h-4" />
                     </div>
                     <div>
                       <div className="text-[11px] text-slate-400 font-semibold uppercase">Phone Numbers</div>
-                      <a href={`tel:${BUSINESS_CONFIG.phones.primary}`} className="block text-sm font-bold text-[#0F172A] hover:text-indigo-600 transition">
+                      <a href={`tel:${BUSINESS_CONFIG.phones.primary}`} className="block text-sm font-bold text-[#0F172A] hover:text-teal-600 transition">
                         {BUSINESS_CONFIG.phones.displayPrimary} (Primary)
                       </a>
                       <a href={`tel:${BUSINESS_CONFIG.phones.secondary}`} className="block text-sm font-semibold text-slate-700 hover:text-electric-600 transition">
@@ -181,7 +181,7 @@ export const ContactPage: React.FC = () => {
                 <div className="pt-3 border-t border-slate-100 grid grid-cols-2 gap-2">
                   <a
                     href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-                    className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-bold text-xs flex items-center justify-center space-x-1.5 transition active:scale-95 shadow-sm"
+                    className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 text-white font-bold text-xs flex items-center justify-center space-x-1.5 transition active:scale-95 shadow-sm"
                   >
                     <Phone className="w-3.5 h-3.5" />
                     <span>Call Now</span>

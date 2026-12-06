@@ -104,7 +104,7 @@ export const SalesPage: React.FC = () => {
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-4 py-2 rounded-xl text-xs font-bold transition ${
                     selectedCategory === cat
-                      ? 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm'
+                      ? 'bg-gradient-to-r from-teal-700 to-teal-500 text-white shadow-sm'
                       : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                   }`}
                 >
@@ -189,9 +189,9 @@ export const SalesPage: React.FC = () => {
           )}
 
           {/* Bottom custom order banner */}
-          <div className="mt-14 p-8 rounded-3xl bg-[#0B0F19] border border-white/[0.08] text-white flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="mt-14 p-8 rounded-3xl bg-[#091316] border border-white/[0.08] text-white flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-indigo-400">Custom Orders & Inquiries</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-teal-400">Custom Orders & Inquiries</span>
               <h3 className="text-2xl font-extrabold mt-1 font-display">Want a Specific Model or Color?</h3>
               <p className="text-sm text-slate-300 mt-1">
                 Share the brand, model, and storage capacity you need. We source official Indian retail units at competitive prices.

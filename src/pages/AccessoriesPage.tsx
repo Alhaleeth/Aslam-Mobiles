@@ -134,7 +134,7 @@ export const AccessoriesPage: React.FC = () => {
           )}
 
           {/* Special request callout */}
-          <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-[#0B0F19] text-white border border-white/[0.08] flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-[#091316] text-white border border-white/[0.08] flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
               <h3 className="text-xl font-bold font-display">Need a specific cover or tempered glass for an older model?</h3>
               <p className="text-xs text-slate-300 mt-1">
@@ -145,7 +145,7 @@ export const AccessoriesPage: React.FC = () => {
               href={getWhatsAppUrl(WhatsAppMessages.accessoryEnquiry())}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-2.5 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white whitespace-nowrap shadow-sm"
+              className="px-5 py-2.5 rounded-full text-xs font-bold bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 text-white whitespace-nowrap shadow-sm"
             >
               Check Availability
             </a>

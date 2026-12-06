@@ -48,7 +48,7 @@ export const Lightbox: React.FC<LightboxProps> = ({
       onClick={onClose}
     >
       <div 
-        className="relative max-w-5xl w-full bg-[#0B0F19] border border-white/10 rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]"
+        className="relative max-w-5xl w-full bg-[#091316] border border-white/10 rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header bar */}
@@ -57,7 +57,7 @@ export const Lightbox: React.FC<LightboxProps> = ({
             <div className="flex items-center space-x-2">
               <h3 className="text-white font-bold text-base md:text-lg">{title}</h3>
               {category && (
-                <span className="text-xs px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 font-semibold border border-indigo-400/30">
+                <span className="text-xs px-2.5 py-0.5 rounded-full bg-teal-500/20 text-teal-300 font-semibold border border-teal-400/30">
                   {category}
                 </span>
               )}
@@ -89,7 +89,7 @@ export const Lightbox: React.FC<LightboxProps> = ({
           {hasPrev && onPrev && (
             <button
               onClick={onPrev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#0B0F19]/80 hover:bg-indigo-950 text-white flex items-center justify-center backdrop-blur-sm border border-white/15 transition shadow-lg"
+              className="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#091316]/80 hover:bg-teal-950 text-white flex items-center justify-center backdrop-blur-sm border border-white/15 transition shadow-lg"
               aria-label="Previous image"
             >
               <ChevronLeft className="w-6 h-6" />
@@ -99,7 +99,7 @@ export const Lightbox: React.FC<LightboxProps> = ({
           {hasNext && onNext && (
             <button
               onClick={onNext}
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#0B0F19]/80 hover:bg-indigo-950 text-white flex items-center justify-center backdrop-blur-sm border border-white/15 transition shadow-lg"
+              className="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#091316]/80 hover:bg-teal-950 text-white flex items-center justify-center backdrop-blur-sm border border-white/15 transition shadow-lg"
               aria-label="Next image"
             >
               <ChevronRight className="w-6 h-6" />

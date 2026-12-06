@@ -7,8 +7,8 @@ export const TrustSection: React.FC = () => {
       icon: Wrench,
       title: 'Expert Mobile Service',
       description: 'Professional solutions for common and advanced mobile problems, diagnosed with precision equipment.',
-      color: 'text-indigo-600',
-      bg: 'bg-indigo-50',
+      color: 'text-teal-600',
+      bg: 'bg-teal-50',
     },
     {
       icon: ShieldCheck,
@@ -28,8 +28,8 @@ export const TrustSection: React.FC = () => {
       icon: Globe,
       title: 'Complete Digital Services',
       description: 'Air tickets, bus tickets and various online services handled conveniently under one roof.',
-      color: 'text-violet-600',
-      bg: 'bg-violet-50',
+      color: 'text-teal-600',
+      bg: 'bg-teal-50',
     },
     {
       icon: HeartHandshake,

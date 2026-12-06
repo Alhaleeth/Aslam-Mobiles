@@ -40,8 +40,8 @@ export const EServicesPage: React.FC = () => {
       </section>
 
       {/* Important Compliance & Information Banner */}
-      <div className="bg-indigo-50/90 border-b border-indigo-200 py-3.5 px-4 text-center">
-        <div className="max-w-4xl mx-auto flex items-center justify-center space-x-2 text-xs text-indigo-950">
+      <div className="bg-teal-50/90 border-b border-teal-200 py-3.5 px-4 text-center">
+        <div className="max-w-4xl mx-auto flex items-center justify-center space-x-2 text-xs text-teal-950">
           <FileText className="w-4 h-4 text-electric-600 shrink-0" />
           <span>
             <strong>Service Note:</strong> Aslam Mobiles provides independent digital customer facilitation and assistance for travel bookings and public internet applications. We do not claim official government affiliation.

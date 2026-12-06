@@ -37,12 +37,12 @@ export const Footer: React.FC = () => {
           {/* Col 1: Brand & Owner */}
           <div className="lg:col-span-4 space-y-4">
             <Link to="/" className="inline-flex items-center space-x-3 group">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <Smartphone className="w-5 h-5 text-white" />
+              <div className="w-10 h-10 rounded-xl bg-white p-1 flex items-center justify-center shadow-md shrink-0">
+                <img src="/logo-icon.png" alt="Aslam Mobiles Logo" className="w-full h-full object-contain" />
               </div>
               <div>
                 <h3 className="text-lg font-extrabold text-white uppercase tracking-wider font-display leading-none">
-                  ASLAM <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-violet-400">MOBILES</span>
+                  ASLAM <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-emerald-300">MOBILES</span>
                 </h3>
                 <p className="text-[11px] text-slate-400 font-medium mt-1">
                   Sales • Service • Accessories • E-Services

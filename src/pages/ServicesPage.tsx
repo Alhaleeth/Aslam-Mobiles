@@ -64,7 +64,7 @@ export const ServicesPage: React.FC = () => {
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               to="/service-request"
-              className="inline-flex items-center space-x-2 px-6 py-3 rounded-full text-sm font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 shadow-lg shadow-indigo-600/25 transition active:scale-95 group"
+              className="inline-flex items-center space-x-2 px-6 py-3 rounded-full text-sm font-bold text-white bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 shadow-lg shadow-teal-600/25 transition active:scale-95 group"
             >
               <Wrench className="w-4 h-4 group-hover:rotate-12 transition" />
               <span>Book a Service Request</span>
@@ -147,7 +147,7 @@ export const ServicesPage: React.FC = () => {
           )}
 
           {/* Bottom Repair Assurance Banner */}
-          <div className="mt-16 p-8 rounded-3xl bg-[#0B0F19] border border-white/[0.08] text-white grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="mt-16 p-8 rounded-3xl bg-[#091316] border border-white/[0.08] text-white grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="flex items-start space-x-3.5">
               <div className="w-10 h-10 rounded-xl bg-electric-500/20 text-electric-400 flex items-center justify-center shrink-0">
                 <ShieldCheck className="w-5 h-5" />

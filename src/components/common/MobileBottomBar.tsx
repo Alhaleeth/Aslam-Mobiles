@@ -17,12 +17,12 @@ export const MobileBottomBar: React.FC = () => {
           onClick={() => setCallDrawerOpen(false)}
         >
           <div 
-            className="w-full max-w-sm bg-[#0B0F19] border border-white/10 rounded-3xl p-5 shadow-2xl text-white space-y-4 animate-in slide-in-from-bottom duration-300"
+            className="w-full max-w-sm bg-[#091316] border border-white/10 rounded-3xl p-5 shadow-2xl text-white space-y-4 animate-in slide-in-from-bottom duration-300"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <div className="flex items-center space-x-2.5">
-                <div className="w-9 h-9 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center">
+                <div className="w-9 h-9 rounded-xl bg-teal-500/20 text-teal-300 flex items-center justify-center">
                   <Phone className="w-4 h-4" />
                 </div>
                 <div>
@@ -67,7 +67,7 @@ export const MobileBottomBar: React.FC = () => {
                 className="flex items-center justify-between w-full p-3 bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 rounded-2xl transition active:scale-98"
               >
                 <div className="flex items-center space-x-3">
-                  <div className="w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-300 flex items-center justify-center">
+                  <div className="w-8 h-8 rounded-lg bg-teal-500/20 text-teal-300 flex items-center justify-center">
                     <Phone className="w-4 h-4" />
                   </div>
                   <div className="text-left">
@@ -75,13 +75,13 @@ export const MobileBottomBar: React.FC = () => {
                     <div className="font-bold text-sm text-white">{BUSINESS_CONFIG.phones.secondary}</div>
                   </div>
                 </div>
-                <span className="text-xs font-bold px-3 py-1 bg-indigo-500/20 text-indigo-300 rounded-xl border border-indigo-400/30">
+                <span className="text-xs font-bold px-3 py-1 bg-teal-500/20 text-teal-300 rounded-xl border border-teal-400/30">
                   Call
                 </span>
               </a>
             </div>
 
-            <div className="pt-2 border-t border-white/10 text-[11px] text-indigo-300 text-center font-medium">
+            <div className="pt-2 border-t border-white/10 text-[11px] text-teal-300 text-center font-medium">
               📍 ECR Road, Senthalaippattinam, Peravurani (Tk)
             </div>
           </div>

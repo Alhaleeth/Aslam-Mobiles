@@ -25,8 +25,8 @@ export const AboutPage: React.FC = () => {
       title: 'Mobile Sales',
       description: 'Budget, mid-range and premium Android smartphones, along with carefully inspected pre-owned models.',
       icon: Smartphone,
-      color: 'text-indigo-600',
-      bg: 'bg-indigo-50'
+      color: 'text-teal-600',
+      bg: 'bg-teal-50'
     },
     {
       title: 'Professional Repair',
@@ -46,8 +46,8 @@ export const AboutPage: React.FC = () => {
       title: 'Digital E-Services',
       description: 'Convenient assistance for domestic and international flight tickets, bus reservations, and online forms.',
       icon: Globe,
-      color: 'text-violet-600',
-      bg: 'bg-violet-50'
+      color: 'text-teal-600',
+      bg: 'bg-teal-50'
     }
   ];
 
@@ -90,16 +90,16 @@ export const AboutPage: React.FC = () => {
             
             {/* Left: Image Card */}
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-[#0B0F19]">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-[#091316]">
                 <img
-                  src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80"
+                  src="/about-store.jpg"
                   alt="Aslam Mobiles Storefront and Consultation"
                   onError={(e) => handleImageError(e, 'store')}
                   className="w-full h-80 sm:h-96 object-cover opacity-90"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-transparent to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#091316] via-transparent to-transparent"></div>
 
-                <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-[#0B0F19]/90 border border-white/15 backdrop-blur-md text-white shadow-lg">
+                <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-[#091316]/90 border border-white/15 backdrop-blur-md text-white shadow-lg">
                   <div className="flex items-center space-x-3">
                     <div className="w-10 h-10 rounded-xl bg-electric-500 flex items-center justify-center text-white font-bold">
                       <User className="w-5 h-5" />
@@ -161,7 +161,7 @@ export const AboutPage: React.FC = () => {
               <div className="pt-4 flex flex-wrap items-center gap-3">
                 <a
                   href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-                  className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 transition shadow-sm"
+                  className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 transition shadow-sm"
                 >
                   <Phone className="w-4 h-4 text-electric-400" />
                   <span>Call {BUSINESS_CONFIG.phones.primary}</span>

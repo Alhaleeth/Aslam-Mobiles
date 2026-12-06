@@ -43,7 +43,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         <span className={`absolute bottom-3 left-3.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold flex items-center space-x-1 ${
           product.stockStatus === 'In Stock' 
             ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' 
-            : 'bg-indigo-50 text-indigo-700 border border-indigo-200'
+            : 'bg-teal-50 text-teal-700 border border-teal-200'
         }`}>
           <span className="w-1.5 h-1.5 rounded-full bg-current"></span>
           <span>{product.stockStatus}</span>

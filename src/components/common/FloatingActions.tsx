@@ -11,9 +11,9 @@ export const FloatingActions: React.FC = () => {
       
       {/* Call Numbers Popover */}
       {callPopover && (
-        <div className="bg-[#0B0F19] border border-white/10 rounded-2xl p-4 shadow-2xl text-white w-72 mb-1 animate-in fade-in slide-in-from-bottom-3">
+        <div className="bg-[#091316] border border-white/10 rounded-2xl p-4 shadow-2xl text-white w-72 mb-1 animate-in fade-in slide-in-from-bottom-3">
           <div className="flex items-center justify-between border-b border-white/10 pb-2.5 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-indigo-400">
+            <span className="text-xs font-bold uppercase tracking-wider text-teal-400">
               Direct Phone Lines
             </span>
             <button 
@@ -46,7 +46,7 @@ export const FloatingActions: React.FC = () => {
               <Phone className="w-4 h-4 text-emerald-400" />
             </a>
 
-            <div className="pt-2 border-t border-white/10 text-[11px] text-indigo-300 flex items-center">
+            <div className="pt-2 border-t border-white/10 text-[11px] text-teal-300 flex items-center">
               <span>📍 ECR Road, Senthalaippattinam, Peravurani</span>
             </div>
           </div>
@@ -56,7 +56,7 @@ export const FloatingActions: React.FC = () => {
       {/* Floating Call Trigger Button */}
       <button
         onClick={() => setCallPopover(!callPopover)}
-        className="w-12 h-12 rounded-full bg-[#0B0F19]/90 backdrop-blur-xl hover:bg-indigo-950 border border-white/15 hover:border-indigo-400/60 text-indigo-400 shadow-xl hover:shadow-glow-cyan flex items-center justify-center transition-all hover:scale-110 active:scale-95 group relative"
+        className="w-12 h-12 rounded-full bg-[#091316]/90 backdrop-blur-xl hover:bg-teal-950 border border-white/15 hover:border-teal-400/60 text-teal-400 shadow-xl hover:shadow-glow-cyan flex items-center justify-center transition-all hover:scale-110 active:scale-95 group relative"
         title="Call Aslam Mobiles"
         aria-label="Call shop"
       >

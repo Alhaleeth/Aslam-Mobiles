@@ -22,7 +22,7 @@ export const StrongCTA: React.FC = () => {
           Need a Mobile, Repair or Digital Service?
         </h2>
 
-        <p className="text-xl sm:text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-violet-400 mt-4 font-display">
+        <p className="text-xl sm:text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-emerald-300 mt-4 font-display">
           Aslam Mobiles is ready to serve you.
         </p>
 

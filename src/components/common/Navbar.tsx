@@ -76,12 +76,14 @@ export const Navbar: React.FC = () => {
               className="flex items-center space-x-2.5 sm:space-x-3 group shrink-0" 
               onClick={() => setMobileMenuOpen(false)}
             >
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center shadow-md shadow-indigo-600/20 group-hover:scale-105 transition-transform duration-300">
-                <Smartphone className="w-4 h-4 sm:w-5 sm:h-5 text-white font-black" />
-              </div>
+              <img
+                src="/logo-icon.png"
+                alt="Aslam Mobiles Logo"
+                className="w-9 h-9 sm:w-10 sm:h-10 object-contain shrink-0 group-hover:scale-105 transition-transform duration-300"
+              />
               <div>
                 <span className="text-lg sm:text-xl font-extrabold tracking-tight text-[#0F172A] uppercase font-display leading-none block">
-                  ASLAM <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-600">MOBILES</span>
+                  ASLAM <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-700 to-teal-500">MOBILES</span>
                 </span>
                 <p className="text-[9px] sm:text-[10px] text-slate-500 font-medium tracking-wider uppercase mt-0.5">
                   Sales • Service • Accessories
@@ -99,7 +101,7 @@ export const Navbar: React.FC = () => {
                     to={link.path}
                     className={`px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-medium transition-all duration-200 ${
                       isActive
-                        ? 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold shadow-sm'
+                        ? 'bg-gradient-to-r from-teal-700 to-teal-500 text-white font-semibold shadow-sm'
                         : 'text-slate-600 hover:text-[#0F172A] hover:bg-white/80'
                     }`}
                   >
@@ -113,7 +115,7 @@ export const Navbar: React.FC = () => {
             <div className="hidden lg:flex items-center space-x-3">
               <Link
                 to="/service-request"
-                className="inline-flex items-center space-x-2 px-4 py-2 rounded-full text-xs font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 shadow-md shadow-indigo-600/20 transition-all hover:scale-[1.03] active:scale-95"
+                className="inline-flex items-center space-x-2 px-4 py-2 rounded-full text-xs font-bold text-white bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 shadow-md shadow-teal-600/20 transition-all hover:scale-[1.03] active:scale-95"
               >
                 <ClipboardList className="w-3.5 h-3.5 text-white" />
                 <span>Book Repair</span>
@@ -124,7 +126,7 @@ export const Navbar: React.FC = () => {
             <div className="flex lg:hidden items-center space-x-2">
               <Link
                 to="/service-request"
-                className="px-3.5 py-1.5 rounded-full text-xs font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 shadow-sm transition active:scale-95"
+                className="px-3.5 py-1.5 rounded-full text-xs font-bold text-white bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 shadow-sm transition active:scale-95"
               >
                 Repair
               </Link>
@@ -132,11 +134,11 @@ export const Navbar: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 rounded-xl text-slate-700 hover:text-[#0F172A] bg-slate-100 border border-slate-200 hover:border-indigo-400 focus:outline-none transition active:scale-95"
+                className="p-2 rounded-xl text-slate-700 hover:text-[#0F172A] bg-slate-100 border border-slate-200 hover:border-teal-400 focus:outline-none transition active:scale-95"
                 aria-label="Toggle navigation drawer"
                 aria-expanded={mobileMenuOpen}
               >
-                {mobileMenuOpen ? <X className="w-5 h-5 text-indigo-600" /> : <Menu className="w-5 h-5" />}
+                {mobileMenuOpen ? <X className="w-5 h-5 text-teal-600" /> : <Menu className="w-5 h-5" />}
               </button>
             </div>
 
@@ -153,19 +155,19 @@ export const Navbar: React.FC = () => {
           aria-modal="true"
         >
           <div 
-            className="w-[85vw] max-w-sm bg-[#0B0F19] border-l border-white/10 h-full max-h-screen flex flex-col justify-between shadow-2xl p-5 sm:p-6 overflow-y-auto animate-in slide-in-from-right duration-300"
+            className="w-[85vw] max-w-sm bg-[#091316] border-l border-white/10 h-full max-h-screen flex flex-col justify-between shadow-2xl p-5 sm:p-6 overflow-y-auto animate-in slide-in-from-right duration-300"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="space-y-4">
               {/* Drawer Top Header */}
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <div className="flex items-center space-x-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center font-bold">
-                    <Smartphone className="w-5 h-5" />
+                  <div className="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center shrink-0">
+                    <img src="/logo-icon.png" alt="Aslam Mobiles Logo" className="w-full h-full object-contain" />
                   </div>
                   <div>
                     <h3 className="font-black text-white text-base leading-tight">ASLAM MOBILES</h3>
-                    <p className="text-[10px] text-indigo-300 font-medium">ECR Road, Senthalaippattinam</p>
+                    <p className="text-[10px] text-teal-300 font-medium">ECR Road, Senthalaippattinam</p>
                   </div>
                 </div>
                 <button
@@ -190,16 +192,16 @@ export const Navbar: React.FC = () => {
                       onClick={() => setMobileMenuOpen(false)}
                       className={`flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition ${
                         isActive
-                          ? 'bg-indigo-500/15 text-indigo-300 border border-indigo-400/30'
+                          ? 'bg-teal-500/15 text-teal-300 border border-teal-400/30'
                           : 'text-slate-300 hover:bg-white/[0.06] hover:text-white'
                       }`}
                     >
                       <div className="flex items-center space-x-3">
-                        <Icon className={`w-4 h-4 ${isActive ? 'text-indigo-300' : 'text-slate-400'}`} />
+                        <Icon className={`w-4 h-4 ${isActive ? 'text-teal-300' : 'text-slate-400'}`} />
                         <span>{link.name}</span>
                       </div>
                       {link.badge ? (
-                        <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-400/30">
+                        <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-teal-500/20 text-teal-300 border border-teal-400/30">
                           {link.badge}
                         </span>
                       ) : (
@@ -216,7 +218,7 @@ export const Navbar: React.FC = () => {
               <Link
                 to="/service-request"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full flex items-center justify-center space-x-2 py-3 rounded-xl text-sm font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 transition shadow-lg shadow-indigo-600/20 active:scale-95"
+                className="w-full flex items-center justify-center space-x-2 py-3 rounded-xl text-sm font-bold text-white bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 transition shadow-lg shadow-teal-600/20 active:scale-95"
               >
                 <Wrench className="w-4 h-4" />
                 <span>Request Mobile Repair</span>
@@ -227,7 +229,7 @@ export const Navbar: React.FC = () => {
                   href={`tel:${BUSINESS_CONFIG.phones.primary}`}
                   className="flex items-center justify-center space-x-1.5 py-2.5 px-2 rounded-xl text-xs font-bold text-slate-200 bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 transition active:scale-95"
                 >
-                  <PhoneCall className="w-3.5 h-3.5 text-indigo-300" />
+                  <PhoneCall className="w-3.5 h-3.5 text-teal-300" />
                   <span>{BUSINESS_CONFIG.phones.primary}</span>
                 </a>
                 <a

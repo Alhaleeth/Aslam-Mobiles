@@ -76,7 +76,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
 
           <Link
             to={`/service-request?service=${encodeURIComponent(service.name)}`}
-            className="h-10 inline-flex items-center justify-center space-x-1.5 px-3 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 transition active:scale-95 shadow-sm"
+            className="h-10 inline-flex items-center justify-center space-x-1.5 px-3 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 transition active:scale-95 shadow-sm"
           >
             <Wrench className="w-3.5 h-3.5" />
             <span>Book Repair</span>

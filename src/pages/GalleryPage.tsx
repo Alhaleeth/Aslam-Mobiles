@@ -78,7 +78,7 @@ export const GalleryPage: React.FC = () => {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2 rounded-xl text-xs font-bold transition ${
                   activeCategory === cat
-                    ? 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm'
+                    ? 'bg-gradient-to-r from-teal-700 to-teal-500 text-white shadow-sm'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
@@ -109,10 +109,10 @@ export const GalleryPage: React.FC = () => {
                 />
 
                 {/* Dark Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-[#0B0F19]/40 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#091316] via-[#091316]/40 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
 
                 {/* Hover Zoom Icon */}
-                <div className="absolute top-4 right-4 w-9 h-9 rounded-full bg-[#0B0F19]/80 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-200 backdrop-blur-sm">
+                <div className="absolute top-4 right-4 w-9 h-9 rounded-full bg-[#091316]/80 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-200 backdrop-blur-sm">
                   <ZoomIn className="w-4 h-4" />
                 </div>
 

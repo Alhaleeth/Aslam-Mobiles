@@ -51,7 +51,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({ items, defaultOpenIn
               <div
                 className={`w-8 h-8 rounded-xl flex items-center justify-center shrink-0 transition-all duration-200 ${
                   isOpen
-                    ? 'bg-gradient-to-br from-indigo-600 to-violet-600 text-white rotate-180 shadow-sm'
+                    ? 'bg-gradient-to-br from-teal-700 to-teal-500 text-white rotate-180 shadow-sm'
                     : 'bg-slate-100 text-slate-500 group-hover:bg-slate-200'
                 }`}
               >
