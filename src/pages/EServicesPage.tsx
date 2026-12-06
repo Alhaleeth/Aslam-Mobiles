@@ -17,31 +17,31 @@ export const EServicesPage: React.FC = () => {
       />
 
       {/* Header */}
-      <section className="bg-navy-950 bg-tech-circuit text-white py-14 sm:py-20 border-b border-navy-800 relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyber-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+      <section className="bg-tech-circuit text-white py-14 sm:py-20 border-b border-white/[0.08] relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-72 bg-electric-500/15 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyber-cyan bg-cyber-cyan/10 px-3.5 py-1 rounded-full border border-cyber-cyan/30">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-cyber-cyan bg-white/[0.06] px-3.5 py-1.5 rounded-full border border-white/[0.12]">
               Convenient Local Online Center
             </span>
-            <span className="text-xs font-semibold text-slate-300 bg-navy-800/80 px-3.5 py-1 rounded-full border border-navy-700">
+            <span className="text-xs font-medium text-slate-300 bg-white/[0.04] px-3.5 py-1.5 rounded-full border border-white/[0.08]">
               📍 ECR Road, Senthalaippattinam
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 tracking-tight font-display">
             Digital & <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-emerald-400">E-Services</span>
           </h1>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mt-2 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mt-3 leading-relaxed">
             Reliable assistance for air and bus ticket reservations, digital applications, and online service guidance at our ECR Road center.
           </p>
         </div>
       </section>
 
       {/* Important Compliance & Information Banner */}
-      <div className="bg-blue-50/90 border-b border-blue-200 py-3.5 px-4 text-center">
-        <div className="max-w-4xl mx-auto flex items-center justify-center space-x-2 text-xs text-blue-950">
+      <div className="bg-indigo-50/90 border-b border-indigo-200 py-3.5 px-4 text-center">
+        <div className="max-w-4xl mx-auto flex items-center justify-center space-x-2 text-xs text-indigo-950">
           <FileText className="w-4 h-4 text-electric-600 shrink-0" />
           <span>
             <strong>Service Note:</strong> Aslam Mobiles provides independent digital customer facilitation and assistance for travel bookings and public internet applications. We do not claim official government affiliation.
@@ -60,7 +60,7 @@ export const EServicesPage: React.FC = () => {
           </div>
 
           {/* Travel Consultation Ribbon */}
-          <div className="mt-16 p-8 rounded-3xl bg-navy-900 text-white border border-navy-800">
+          <div className="mt-16 p-8 rounded-3xl bg-[#090D16] text-white border border-white/[0.08] shadow-xl">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8 space-y-2">
                 <div className="flex items-center space-x-2 text-emerald-400 text-xs font-bold uppercase tracking-wider">
@@ -88,7 +88,7 @@ export const EServicesPage: React.FC = () => {
 
                 <a
                   href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-                  className="inline-flex items-center justify-center space-x-2 px-6 py-3 rounded-xl text-xs font-bold text-slate-200 bg-navy-800 hover:bg-navy-700 border border-navy-700 transition"
+                  className="inline-flex items-center justify-center space-x-2 px-6 py-3 rounded-xl text-xs font-bold text-slate-200 bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 transition"
                 >
                   <Phone className="w-4 h-4 text-electric-400" />
                   <span>Call Travel Desk ({BUSINESS_CONFIG.phones.primary})</span>

@@ -25,8 +25,8 @@ export const AboutPage: React.FC = () => {
       title: 'Mobile Sales',
       description: 'Budget, mid-range and premium Android smartphones, along with carefully inspected pre-owned models.',
       icon: Smartphone,
-      color: 'text-blue-500',
-      bg: 'bg-blue-50'
+      color: 'text-indigo-600',
+      bg: 'bg-indigo-50'
     },
     {
       title: 'Professional Repair',
@@ -46,8 +46,8 @@ export const AboutPage: React.FC = () => {
       title: 'Digital E-Services',
       description: 'Convenient assistance for domestic and international flight tickets, bus reservations, and online forms.',
       icon: Globe,
-      color: 'text-cyan-500',
-      bg: 'bg-cyan-50'
+      color: 'text-violet-600',
+      bg: 'bg-violet-50'
     }
   ];
 
@@ -61,23 +61,23 @@ export const AboutPage: React.FC = () => {
       />
 
       {/* Hero Banner */}
-      <section className="bg-navy-950 bg-tech-circuit text-white py-16 sm:py-20 border-b border-navy-800 relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyber-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+      <section className="bg-tech-circuit text-white py-16 sm:py-20 border-b border-white/[0.08] relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-72 bg-electric-500/15 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyber-cyan bg-cyber-cyan/10 px-3.5 py-1 rounded-full border border-cyber-cyan/30">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-cyber-cyan bg-white/[0.06] px-3.5 py-1.5 rounded-full border border-white/[0.12]">
               Our Business Profile
             </span>
-            <span className="text-xs font-semibold text-slate-300 bg-navy-800/80 px-3.5 py-1 rounded-full border border-navy-700">
+            <span className="text-xs font-medium text-slate-300 bg-white/[0.04] px-3.5 py-1.5 rounded-full border border-white/[0.08]">
               📍 ECR Road, Senthalaippattinam
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight uppercase">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 tracking-tight uppercase font-display">
             About <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-electric-400">Aslam Mobiles</span>
           </h1>
-          <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto mt-3">
+          <p className="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto mt-3">
             Your trusted local destination on ECR Road, Senthalaippattinam for mobile sales, technical service, genuine accessories, and online digital solutions.
           </p>
         </div>
@@ -90,16 +90,16 @@ export const AboutPage: React.FC = () => {
             
             {/* Left: Image Card */}
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-navy-900">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-[#0B0F19]">
                 <img
                   src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80"
                   alt="Aslam Mobiles Storefront and Consultation"
                   onError={(e) => handleImageError(e, 'store')}
                   className="w-full h-80 sm:h-96 object-cover opacity-90"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-transparent to-transparent"></div>
 
-                <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-navy-900/95 border border-navy-700 backdrop-blur-md text-white shadow-lg">
+                <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-[#0B0F19]/90 border border-white/15 backdrop-blur-md text-white shadow-lg">
                   <div className="flex items-center space-x-3">
                     <div className="w-10 h-10 rounded-xl bg-electric-500 flex items-center justify-center text-white font-bold">
                       <User className="w-5 h-5" />
@@ -120,7 +120,7 @@ export const AboutPage: React.FC = () => {
                 <span className="text-xs font-bold uppercase tracking-wider text-electric-600 bg-electric-50 px-3 py-1 rounded-full border border-electric-100">
                   Who We Are
                 </span>
-                <h2 className="text-3xl font-black text-navy-900 mt-2">
+                <h2 className="text-3xl font-extrabold text-[#0F172A] mt-2 font-display">
                   Complete Mobile & Digital Solutions Under One Roof
                 </h2>
               </div>
@@ -136,22 +136,22 @@ export const AboutPage: React.FC = () => {
 
               {/* Core Principles */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
-                  <div className="flex items-center space-x-2 text-navy-900 font-bold text-sm">
+                <div className="p-5 rounded-2xl border border-slate-200/80 bg-white shadow-subtle">
+                  <div className="flex items-center space-x-2 text-[#090D16] font-bold text-sm font-display">
                     <ShieldCheck className="w-4 h-4 text-emerald-500" />
                     <span>Tested Spare Parts</span>
                   </div>
-                  <p className="text-xs text-slate-600 mt-1">
+                  <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
                     Quality displays, glass, batteries, and charging ports installed with care.
                   </p>
                 </div>
 
-                <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
-                  <div className="flex items-center space-x-2 text-navy-900 font-bold text-sm">
+                <div className="p-5 rounded-2xl border border-slate-200/80 bg-white shadow-subtle">
+                  <div className="flex items-center space-x-2 text-[#090D16] font-bold text-sm font-display">
                     <HeartHandshake className="w-4 h-4 text-electric-500" />
                     <span>Transparent Pricing</span>
                   </div>
-                  <p className="text-xs text-slate-600 mt-1">
+                  <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
                     Clear quotes before initiating repair work, with no surprise hidden fees.
                   </p>
                 </div>
@@ -161,7 +161,7 @@ export const AboutPage: React.FC = () => {
               <div className="pt-4 flex flex-wrap items-center gap-3">
                 <a
                   href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-                  className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-navy-900 hover:bg-electric-600 transition"
+                  className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 transition shadow-sm"
                 >
                   <Phone className="w-4 h-4 text-electric-400" />
                   <span>Call {BUSINESS_CONFIG.phones.primary}</span>
@@ -192,7 +192,7 @@ export const AboutPage: React.FC = () => {
             <span className="text-xs font-bold uppercase tracking-wider text-electric-600 bg-electric-50 px-3 py-1 rounded-full border border-electric-100">
               Our Core Departments
             </span>
-            <h2 className="text-3xl font-black text-navy-900 mt-2">
+            <h2 className="text-3xl font-extrabold text-[#0F172A] mt-2 font-display">
               Everything You Need in Mobile & Digital
             </h2>
             <p className="text-sm text-slate-600 mt-2">
@@ -206,16 +206,16 @@ export const AboutPage: React.FC = () => {
               return (
                 <div
                   key={idx}
-                  className="bg-white rounded-2xl p-6 border border-slate-200 shadow-subtle hover:shadow-card hover:border-electric-500/40 transition duration-300 flex flex-col justify-between"
+                  className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:shadow-card-hover hover:-translate-y-1 hover:border-electric-500/35 transition-all duration-300 flex flex-col justify-between group"
                 >
                   <div>
-                    <div className={`w-12 h-12 rounded-xl ${pillar.bg} ${pillar.color} flex items-center justify-center mb-4`}>
+                    <div className={`w-12 h-12 rounded-xl ${pillar.bg} ${pillar.color} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                       <Icon className="w-6 h-6" />
                     </div>
-                    <h3 className="text-lg font-bold text-navy-900 mb-2">
+                    <h3 className="text-lg font-bold text-[#090D16] mb-2 font-display leading-snug">
                       {pillar.title}
                     </h3>
-                    <p className="text-xs text-slate-600 leading-relaxed">
+                    <p className="text-sm text-slate-600 leading-relaxed">
                       {pillar.description}
                     </p>
                   </div>

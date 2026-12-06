@@ -29,7 +29,7 @@ export const ContactForm: React.FC = () => {
     return (
       <div className="bg-white rounded-2xl border border-emerald-200 p-8 shadow-card text-center">
         <CheckCircle className="w-12 h-12 text-emerald-500 mx-auto mb-3" />
-        <h3 className="text-xl font-bold text-navy-900">Message Prepared!</h3>
+        <h3 className="text-xl font-bold text-[#0F172A] font-display">Message Prepared!</h3>
         <p className="text-sm text-slate-600 mt-1">
           Your enquiry has been opened in WhatsApp to chat with Aslam Mobiles.
         </p>
@@ -48,7 +48,7 @@ export const ContactForm: React.FC = () => {
 
   return (
     <form onSubmit={handleSubmit} className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-card">
-      <h3 className="text-xl font-bold text-navy-900 mb-1">
+      <h3 className="text-xl font-bold text-[#0F172A] mb-1 font-display">
         Send Us a Direct Message
       </h3>
       <p className="text-xs text-slate-500 mb-6">

@@ -41,30 +41,30 @@ export const AccessoriesPage: React.FC = () => {
       />
 
       {/* Header */}
-      <section className="bg-navy-950 bg-tech-circuit text-white py-14 sm:py-20 border-b border-navy-800 relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyber-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+      <section className="bg-tech-circuit text-white py-14 sm:py-20 border-b border-white/[0.08] relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-72 bg-electric-500/15 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyber-cyan bg-cyber-cyan/10 px-3.5 py-1 rounded-full border border-cyber-cyan/30">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-cyber-cyan bg-white/[0.06] px-3.5 py-1.5 rounded-full border border-white/[0.12]">
               Premium Smartphone Add-ons
             </span>
-            <span className="text-xs font-semibold text-slate-300 bg-navy-800/80 px-3.5 py-1 rounded-full border border-navy-700">
+            <span className="text-xs font-medium text-slate-300 bg-white/[0.04] px-3.5 py-1.5 rounded-full border border-white/[0.08]">
               📍 In-Store at ECR Road, Senthalaippattinam
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 tracking-tight font-display">
             Mobile <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-electric-400">Accessories Collection</span>
           </h1>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mt-2 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mt-3 leading-relaxed">
             Protect and enhance your smartphone with original-quality tempered glass, heavy-duty chargers, cables, audio gadgets, and car accessories available at our shop.
           </p>
         </div>
       </section>
 
       {/* Filter Tabs */}
-      <section className="py-6 bg-white border-b border-slate-200 sticky top-20 z-30 shadow-sm backdrop-blur-md bg-white/95">
+      <section className="py-4 bg-white/95 border-b border-slate-200/80 sticky top-16 z-30 shadow-sm backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             
@@ -76,9 +76,9 @@ export const AccessoriesPage: React.FC = () => {
                   <button
                     key={tab.value}
                     onClick={() => setSelectedCategory(tab.value)}
-                    className={`flex items-center space-x-1.5 px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition ${
+                    className={`flex items-center space-x-1.5 px-3.5 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition ${
                       selectedCategory === tab.value
-                        ? 'bg-navy-900 text-white shadow-sm'
+                        ? 'bg-[#090D16] text-white shadow-sm'
                         : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                     }`}
                   >
@@ -117,7 +117,7 @@ export const AccessoriesPage: React.FC = () => {
           {filteredAccessories.length === 0 && (
             <div className="text-center py-16 bg-white rounded-2xl border border-slate-200 p-8 max-w-md mx-auto">
               <Headphones className="w-12 h-12 text-slate-300 mx-auto mb-3" />
-              <h3 className="text-lg font-bold text-navy-900">No accessories found</h3>
+              <h3 className="text-lg font-bold text-[#0F172A] font-display">No accessories found</h3>
               <p className="text-xs text-slate-500 mt-1">
                 We carry hundreds of cases, screen protectors, and cables for various brands at our store.
               </p>
@@ -134,9 +134,9 @@ export const AccessoriesPage: React.FC = () => {
           )}
 
           {/* Special request callout */}
-          <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-navy-900 text-white flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-[#0B0F19] text-white border border-white/[0.08] flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
-              <h3 className="text-xl font-bold">Need a specific cover or tempered glass for an older model?</h3>
+              <h3 className="text-xl font-bold font-display">Need a specific cover or tempered glass for an older model?</h3>
               <p className="text-xs text-slate-300 mt-1">
                 We maintain stock for both the newest flagships and classic phone models. Contact us directly with your exact model name!
               </p>
@@ -145,7 +145,7 @@ export const AccessoriesPage: React.FC = () => {
               href={getWhatsAppUrl(WhatsAppMessages.accessoryEnquiry())}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-2.5 rounded-xl text-xs font-bold bg-electric-500 hover:bg-electric-600 text-white whitespace-nowrap"
+              className="px-5 py-2.5 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white whitespace-nowrap shadow-sm"
             >
               Check Availability
             </a>

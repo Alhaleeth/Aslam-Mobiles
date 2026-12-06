@@ -17,12 +17,12 @@ export const MobileBottomBar: React.FC = () => {
           onClick={() => setCallDrawerOpen(false)}
         >
           <div 
-            className="w-full max-w-sm bg-navy-950 border border-navy-700 rounded-3xl p-5 shadow-2xl text-white space-y-4 animate-in slide-in-from-bottom duration-300"
+            className="w-full max-w-sm bg-[#0B0F19] border border-white/10 rounded-3xl p-5 shadow-2xl text-white space-y-4 animate-in slide-in-from-bottom duration-300"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between border-b border-navy-800 pb-3">
+            <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <div className="flex items-center space-x-2.5">
-                <div className="w-9 h-9 rounded-xl bg-electric-500/20 text-cyber-cyan flex items-center justify-center">
+                <div className="w-9 h-9 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center">
                   <Phone className="w-4 h-4" />
                 </div>
                 <div>
@@ -32,7 +32,7 @@ export const MobileBottomBar: React.FC = () => {
               </div>
               <button 
                 onClick={() => setCallDrawerOpen(false)}
-                className="text-slate-400 hover:text-white p-1 rounded-lg hover:bg-navy-900"
+                className="text-slate-400 hover:text-white p-1 rounded-lg hover:bg-white/[0.08]"
                 aria-label="Close call drawer"
               >
                 <X className="w-5 h-5" />
@@ -46,7 +46,7 @@ export const MobileBottomBar: React.FC = () => {
             <div className="space-y-2.5">
               <a
                 href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-                className="flex items-center justify-between w-full p-3 bg-navy-900 hover:bg-navy-800 border border-navy-700/80 rounded-2xl transition active:scale-98"
+                className="flex items-center justify-between w-full p-3 bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 rounded-2xl transition active:scale-98"
               >
                 <div className="flex items-center space-x-3">
                   <div className="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
@@ -64,10 +64,10 @@ export const MobileBottomBar: React.FC = () => {
 
               <a
                 href={`tel:${BUSINESS_CONFIG.phones.secondary}`}
-                className="flex items-center justify-between w-full p-3 bg-navy-900 hover:bg-navy-800 border border-navy-700/80 rounded-2xl transition active:scale-98"
+                className="flex items-center justify-between w-full p-3 bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 rounded-2xl transition active:scale-98"
               >
                 <div className="flex items-center space-x-3">
-                  <div className="w-8 h-8 rounded-lg bg-electric-500/20 text-cyber-cyan flex items-center justify-center">
+                  <div className="w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-300 flex items-center justify-center">
                     <Phone className="w-4 h-4" />
                   </div>
                   <div className="text-left">
@@ -75,13 +75,13 @@ export const MobileBottomBar: React.FC = () => {
                     <div className="font-bold text-sm text-white">{BUSINESS_CONFIG.phones.secondary}</div>
                   </div>
                 </div>
-                <span className="text-xs font-bold px-3 py-1 bg-electric-500/20 text-cyber-cyan rounded-xl border border-cyber-cyan/30">
+                <span className="text-xs font-bold px-3 py-1 bg-indigo-500/20 text-indigo-300 rounded-xl border border-indigo-400/30">
                   Call
                 </span>
               </a>
             </div>
 
-            <div className="pt-2 border-t border-navy-800/80 text-[11px] text-cyber-cyan text-center font-medium">
+            <div className="pt-2 border-t border-white/10 text-[11px] text-indigo-300 text-center font-medium">
               📍 ECR Road, Senthalaippattinam, Peravurani (Tk)
             </div>
           </div>
@@ -91,7 +91,7 @@ export const MobileBottomBar: React.FC = () => {
       {/* Sticky Mobile Bottom Navigation Bar (4-Tab Native App Layout) */}
       <nav 
         aria-label="Mobile navigation"
-        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-navy-950/95 backdrop-blur-xl border-t border-navy-800/90 py-1.5 px-2 shadow-[0_-4px_25px_rgba(0,0,0,0.4)]"
+        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#090D16]/95 backdrop-blur-2xl border-t border-white/[0.08] py-1.5 px-2 shadow-[0_-8px_30px_rgba(0,0,0,0.45)]"
         style={{ paddingBottom: 'max(0.375rem, env(safe-area-inset-bottom, 0px))' }}
       >
         <div className="grid grid-cols-4 gap-1 max-w-md mx-auto">

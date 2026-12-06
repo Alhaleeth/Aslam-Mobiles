@@ -78,7 +78,7 @@ export const BUSINESS_CONFIG: BusinessConfig = {
     cityState: "Peravurani (Tk), Thanjavur, Tamil Nadu - 614612",
     landmarkPlaceholder: "ECR Road, Senthalaippattinam",
     googleMapsEmbedUrlPlaceholder:
-      "https://maps.google.com/maps?q=ECR+Road,+Senthalaippattinam,+Peravurani,+Thanjavur+614612&t=&z=15&ie=UTF8&iwloc=&output=embed",
+      "https://maps.google.com/maps?q=Aslam+Mobiles,+ECR+Road,+Senthalaippattinam,+Peravurani,+Thanjavur+614612&t=&z=16&ie=UTF8&iwloc=&output=embed",
     googleMapsDirectionsUrlPlaceholder:
       "https://www.google.com/maps/search/?api=1&query=Aslam+Mobiles+ECR+Road+Senthalaippattinam+Peravurani+Thanjavur+614612",
     isAddressConfigured: true,

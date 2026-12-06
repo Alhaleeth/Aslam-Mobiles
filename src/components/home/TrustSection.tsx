@@ -7,8 +7,8 @@ export const TrustSection: React.FC = () => {
       icon: Wrench,
       title: 'Expert Mobile Service',
       description: 'Professional solutions for common and advanced mobile problems, diagnosed with precision equipment.',
-      color: 'text-blue-500',
-      bg: 'bg-blue-50',
+      color: 'text-indigo-600',
+      bg: 'bg-indigo-50',
     },
     {
       icon: ShieldCheck,
@@ -28,8 +28,8 @@ export const TrustSection: React.FC = () => {
       icon: Globe,
       title: 'Complete Digital Services',
       description: 'Air tickets, bus tickets and various online services handled conveniently under one roof.',
-      color: 'text-cyan-500',
-      bg: 'bg-cyan-50',
+      color: 'text-violet-600',
+      bg: 'bg-violet-50',
     },
     {
       icon: HeartHandshake,
@@ -41,36 +41,36 @@ export const TrustSection: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 bg-slate-50 bg-tech-grid border-b border-slate-200/80 relative">
+    <section className="py-20 bg-[#F8FAFC] bg-tech-grid border-b border-slate-200/70 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-xs font-bold uppercase tracking-wider text-electric-600 bg-electric-50 px-3.5 py-1.5 rounded-full border border-electric-100 shadow-sm">
+        <div className="text-center max-w-3xl mx-auto mb-14">
+          <span className="inline-flex items-center text-[11px] font-bold uppercase tracking-widest text-electric-600 bg-electric-50 px-3.5 py-1.5 rounded-full border border-electric-100">
             Commitment to Excellence • Senthalaippattinam
           </span>
-          <h2 className="text-3xl sm:text-4xl font-black text-navy-900 mt-3 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#090D16] mt-3 tracking-tight font-display">
             Why Choose Aslam Mobiles?
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 mt-3">
+          <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
             Combining dependable mobile repair engineering, honest component pricing, and trusted customer service right on ECR Road.
           </p>
         </div>
 
         {/* 5 Cards Grid - Equal Heights & Aligned */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 items-stretch">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 items-stretch">
           {trustCards.map((card, idx) => {
             const Icon = card.icon;
             return (
               <div
                 key={idx}
-                className="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-subtle hover:shadow-card-hover hover:border-electric-500/40 transition-all duration-300 flex flex-col items-center text-center justify-between group h-full"
+                className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:shadow-card-hover hover:-translate-y-1 hover:border-electric-500/35 transition-all duration-300 flex flex-col items-center text-center justify-between group h-full relative overflow-hidden"
               >
                 <div className="flex flex-col items-center">
-                  <div className={`w-14 h-14 rounded-2xl ${card.bg} ${card.color} flex items-center justify-center mb-5 group-hover:scale-110 group-hover:rotate-3 transition duration-300 shadow-sm`}>
-                    <Icon className="w-7 h-7" />
+                  <div className={`w-12 h-12 rounded-xl ${card.bg} ${card.color} flex items-center justify-center mb-4 group-hover:scale-110 transition duration-300`}>
+                    <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-base font-bold text-navy-900 mb-2">
+                  <h3 className="text-base font-bold text-[#090D16] mb-2 font-display leading-snug">
                     {card.title}
                   </h3>
                 </div>

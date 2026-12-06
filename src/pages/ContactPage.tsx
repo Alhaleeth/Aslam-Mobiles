@@ -18,34 +18,34 @@ export const ContactPage: React.FC = () => {
       />
 
       {/* Header */}
-      <section className="bg-navy-950 bg-tech-circuit text-white py-14 sm:py-20 border-b border-navy-800 relative overflow-hidden">
+      <section className="bg-tech-circuit text-white py-14 sm:py-20 border-b border-white/[0.08] relative overflow-hidden">
         {/* Glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyber-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-72 bg-electric-500/15 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyber-cyan bg-cyber-cyan/10 px-3.5 py-1 rounded-full border border-cyber-cyan/30">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-cyber-cyan bg-white/[0.06] px-3.5 py-1.5 rounded-full border border-white/[0.12]">
               Reach Out Anytime
             </span>
-            <span className="text-xs font-semibold text-slate-300 bg-navy-800/80 px-3.5 py-1 rounded-full border border-navy-700">
+            <span className="text-xs font-medium text-slate-300 bg-white/[0.04] px-3.5 py-1.5 rounded-full border border-white/[0.08]">
               📍 ECR Road, Senthalaippattinam, Peravurani
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 tracking-tight font-display">
             Contact <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-electric-400">Aslam Mobiles</span>
           </h1>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mt-2 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mt-3 leading-relaxed">
             Have a question about a phone model, need an instant repair estimate, or looking to book tickets? Visit our store on ECR Road or contact us directly.
           </p>
 
           {/* Quick Action Ribbon */}
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-              className="inline-flex items-center space-x-2 px-6 py-3.5 rounded-xl text-sm font-bold text-navy-950 bg-white hover:bg-slate-100 shadow-lg hover:shadow-glow-cyan transition active:scale-95 group"
+              className="inline-flex items-center space-x-2 px-6 py-3.5 rounded-full text-sm font-bold text-[#090D16] bg-white hover:bg-slate-100 shadow-lg hover:shadow-glow-cyan transition active:scale-95 group"
             >
-              <Phone className="w-4 h-4 text-electric-600 animate-pulse group-hover:scale-110 transition" />
+              <Phone className="w-4 h-4 text-electric-600 group-hover:scale-110 transition" />
               <span>Call {BUSINESS_CONFIG.phones.primary}</span>
             </a>
 
@@ -53,7 +53,7 @@ export const ContactPage: React.FC = () => {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center space-x-2 px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-600/30 transition active:scale-95 group"
+              className="inline-flex items-center space-x-2 px-6 py-3.5 rounded-full text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-600/30 transition active:scale-95 group"
             >
               <MessageCircle className="w-4 h-4 fill-white/20 group-hover:scale-110 transition" />
               <span>WhatsApp Us</span>
@@ -63,7 +63,7 @@ export const ContactPage: React.FC = () => {
               href={BUSINESS_CONFIG.location.googleMapsDirectionsUrlPlaceholder}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center space-x-2 px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-navy-800 hover:bg-navy-700 border border-slate-600 hover:border-cyber-cyan/50 transition active:scale-95 group"
+              className="inline-flex items-center space-x-2 px-6 py-3.5 rounded-full text-sm font-bold text-white bg-white/[0.07] hover:bg-white/[0.12] border border-white/[0.12] hover:border-cyber-cyan/50 transition active:scale-95 group"
             >
               <MapPin className="w-4 h-4 text-cyber-cyan group-hover:scale-110 transition" />
               <span>Get Directions</span>
@@ -81,9 +81,9 @@ export const ContactPage: React.FC = () => {
             <div className="lg:col-span-5 space-y-6">
               
               {/* Business Overview Card */}
-              <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-card space-y-4">
+              <div className="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-subtle space-y-4">
                 <div className="border-b border-slate-100 pb-3">
-                  <h3 className="text-xl font-black text-navy-900 uppercase tracking-wide">
+                  <h3 className="text-xl font-extrabold text-[#090D16] uppercase tracking-wide font-display">
                     ASLAM MOBILES
                   </h3>
                   <div className="flex items-center space-x-2 text-xs text-slate-500 mt-1">
@@ -94,12 +94,12 @@ export const ContactPage: React.FC = () => {
 
                 <div className="space-y-3.5 text-xs text-slate-700">
                   <div className="flex items-start space-x-3">
-                    <div className="w-8 h-8 rounded-lg bg-blue-50 text-electric-600 flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
                       <Phone className="w-4 h-4" />
                     </div>
                     <div>
                       <div className="text-[11px] text-slate-400 font-semibold uppercase">Phone Numbers</div>
-                      <a href={`tel:${BUSINESS_CONFIG.phones.primary}`} className="block text-sm font-bold text-navy-900 hover:text-electric-600 transition">
+                      <a href={`tel:${BUSINESS_CONFIG.phones.primary}`} className="block text-sm font-bold text-[#0F172A] hover:text-indigo-600 transition">
                         {BUSINESS_CONFIG.phones.displayPrimary} (Primary)
                       </a>
                       <a href={`tel:${BUSINESS_CONFIG.phones.secondary}`} className="block text-sm font-semibold text-slate-700 hover:text-electric-600 transition">
@@ -132,7 +132,7 @@ export const ContactPage: React.FC = () => {
                     </div>
                     <div>
                       <div className="text-[11px] text-slate-400 font-semibold uppercase">Working Timings</div>
-                      <div className="text-sm font-bold text-navy-900">
+                      <div className="text-sm font-bold text-[#0F172A]">
                         {BUSINESS_CONFIG.workingHours.days}: {BUSINESS_CONFIG.workingHours.timings}
                       </div>
                       <div className="text-slate-500">
@@ -152,7 +152,7 @@ export const ContactPage: React.FC = () => {
                           Verified
                         </span>
                       </div>
-                      <p className="text-xs text-navy-900 font-bold leading-relaxed mt-0.5">
+                      <p className="text-xs text-[#0F172A] font-bold leading-relaxed mt-0.5">
                         {BUSINESS_CONFIG.location.addressPlaceholder}
                       </p>
                       <p className="text-[11px] text-slate-600 mt-1">
@@ -181,7 +181,7 @@ export const ContactPage: React.FC = () => {
                 <div className="pt-3 border-t border-slate-100 grid grid-cols-2 gap-2">
                   <a
                     href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-                    className="py-2.5 px-3 rounded-xl bg-navy-900 hover:bg-electric-600 text-white font-bold text-xs flex items-center justify-center space-x-1.5 transition active:scale-95 shadow-sm"
+                    className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-bold text-xs flex items-center justify-center space-x-1.5 transition active:scale-95 shadow-sm"
                   >
                     <Phone className="w-3.5 h-3.5" />
                     <span>Call Now</span>
@@ -200,7 +200,7 @@ export const ContactPage: React.FC = () => {
               </div>
 
               {/* Verified Location Card */}
-              <div className="p-5 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-950 text-white border border-navy-800 shadow-md space-y-2">
+              <div className="p-6 rounded-2xl bg-[#090D16] text-white border border-white/[0.08] shadow-card space-y-2.5">
                 <div className="font-bold flex items-center space-x-2 text-cyber-cyan text-sm">
                   <MapPin className="w-4 h-4 animate-pulse" />
                   <span>Visiting Our Shop in Senthalaippattinam?</span>
@@ -229,10 +229,10 @@ export const ContactPage: React.FC = () => {
               <ContactForm />
 
               {/* Map Embed Box */}
-              <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-subtle space-y-4">
+              <div className="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-subtle space-y-4">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h4 className="font-bold text-navy-900 text-base flex items-center">
+                    <h4 className="font-bold text-[#0F172A] text-base flex items-center font-display">
                       <MapPin className="w-4 h-4 text-cyber-cyan mr-1.5" />
                       Shop Location Map (ECR Road)
                     </h4>
@@ -260,7 +260,7 @@ export const ContactPage: React.FC = () => {
                   ) : (
                     <div className="space-y-2 max-w-sm p-6 text-center">
                       <MapPin className="w-8 h-8 text-slate-400 mx-auto" />
-                      <div className="text-sm font-bold text-navy-900">
+                      <div className="text-sm font-bold text-[#0F172A]">
                         ECR Road, Senthalaippattinam
                       </div>
                       <p className="text-xs text-slate-500">

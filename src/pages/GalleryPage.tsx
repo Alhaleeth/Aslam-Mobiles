@@ -46,30 +46,30 @@ export const GalleryPage: React.FC = () => {
       />
 
       {/* Header */}
-      <section className="bg-navy-950 bg-tech-circuit text-white py-14 sm:py-20 border-b border-navy-800 relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyber-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+      <section className="bg-tech-circuit text-white py-14 sm:py-20 border-b border-white/[0.08] relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-72 bg-electric-500/15 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyber-cyan bg-cyber-cyan/10 px-3.5 py-1 rounded-full border border-cyber-cyan/30">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-cyber-cyan bg-white/[0.06] px-3.5 py-1.5 rounded-full border border-white/[0.12]">
               Visual Experience
             </span>
-            <span className="text-xs font-semibold text-slate-300 bg-navy-800/80 px-3.5 py-1 rounded-full border border-navy-700">
+            <span className="text-xs font-medium text-slate-300 bg-white/[0.04] px-3.5 py-1.5 rounded-full border border-white/[0.08]">
               📍 ECR Road, Senthalaippattinam
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 tracking-tight font-display">
             Aslam Mobiles <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-electric-400">Gallery</span>
           </h1>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mt-2 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mt-3 leading-relaxed">
             Take a look at our mobile sales inventory, repair bench, genuine accessories collection, and customer service facilities at ECR Road.
           </p>
         </div>
       </section>
 
       {/* Category Toolbar */}
-      <section className="py-6 bg-white border-b border-slate-200 sticky top-20 z-30 shadow-sm backdrop-blur-md bg-white/95">
+      <section className="py-4 bg-white/95 border-b border-slate-200/80 sticky top-16 z-30 shadow-sm backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-center flex-wrap gap-2">
             {categories.map((cat) => (
@@ -78,7 +78,7 @@ export const GalleryPage: React.FC = () => {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2 rounded-xl text-xs font-bold transition ${
                   activeCategory === cat
-                    ? 'bg-navy-900 text-white shadow-sm'
+                    ? 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
@@ -98,7 +98,7 @@ export const GalleryPage: React.FC = () => {
               <div
                 key={item.id}
                 onClick={() => setSelectedIdx(idx)}
-                className="group relative h-64 sm:h-72 rounded-2xl overflow-hidden cursor-pointer bg-slate-200 border border-slate-200 shadow-subtle hover:shadow-card-hover transition-all duration-300 flex flex-col justify-end"
+                className="group relative h-64 sm:h-72 rounded-2xl overflow-hidden cursor-pointer bg-slate-200 border border-slate-200/80 shadow-subtle hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-end"
               >
                 <img
                   src={item.image}
@@ -109,10 +109,10 @@ export const GalleryPage: React.FC = () => {
                 />
 
                 {/* Dark Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-[#0B0F19]/40 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
 
                 {/* Hover Zoom Icon */}
-                <div className="absolute top-4 right-4 w-9 h-9 rounded-full bg-navy-900/80 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-200 backdrop-blur-sm">
+                <div className="absolute top-4 right-4 w-9 h-9 rounded-full bg-[#0B0F19]/80 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-200 backdrop-blur-sm">
                   <ZoomIn className="w-4 h-4" />
                 </div>
 

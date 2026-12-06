@@ -41,39 +41,39 @@ export const ServicesPage: React.FC = () => {
       />
 
       {/* Header Banner */}
-      <section className="bg-navy-950 bg-tech-circuit text-white py-14 sm:py-20 border-b border-navy-800 relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyber-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+      <section className="bg-tech-circuit text-white py-14 sm:py-20 border-b border-white/[0.08] relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-72 bg-electric-500/15 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyber-cyan bg-cyber-cyan/10 px-3.5 py-1 rounded-full border border-cyber-cyan/30">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-cyber-cyan bg-white/[0.06] px-3.5 py-1.5 rounded-full border border-white/[0.12]">
               Professional Technical Laboratory
             </span>
-            <span className="text-xs font-semibold text-slate-300 bg-navy-800/80 px-3.5 py-1 rounded-full border border-navy-700">
+            <span className="text-xs font-medium text-slate-300 bg-white/[0.04] px-3.5 py-1.5 rounded-full border border-white/[0.08]">
               📍 Workshop on ECR Road, Senthalaippattinam
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 tracking-tight font-display">
             Our Complete <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-electric-400">Mobile Services</span>
           </h1>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mt-2 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mt-3 leading-relaxed">
             Expert diagnostic and component-level repair solutions for all popular smartphone brands. Fast turnaround with tested replacement parts right on ECR Road.
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               to="/service-request"
-              className="inline-flex items-center space-x-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-electric-500 hover:bg-electric-600 shadow-lg shadow-electric-500/25 transition active:scale-95 group"
+              className="inline-flex items-center space-x-2 px-6 py-3 rounded-full text-sm font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 shadow-lg shadow-indigo-600/25 transition active:scale-95 group"
             >
               <Wrench className="w-4 h-4 group-hover:rotate-12 transition" />
               <span>Book a Service Request</span>
             </Link>
             <a
               href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-              className="inline-flex items-center space-x-2 px-5 py-3 rounded-xl text-sm font-bold text-slate-200 bg-navy-800 hover:bg-navy-700 border border-slate-700 hover:border-cyber-cyan/40 transition active:scale-95"
+              className="inline-flex items-center space-x-2 px-5 py-3 rounded-full text-sm font-bold text-slate-200 bg-white/[0.07] hover:bg-white/[0.12] border border-white/[0.12] hover:border-cyber-cyan/40 transition active:scale-95"
             >
-              <Phone className="w-4 h-4 text-cyber-cyan animate-pulse" />
+              <Phone className="w-4 h-4 text-cyber-cyan" />
               <span>Call Technician</span>
             </a>
           </div>
@@ -81,7 +81,7 @@ export const ServicesPage: React.FC = () => {
       </section>
 
       {/* Toolbar / Filters */}
-      <section className="py-6 bg-white border-b border-slate-200 sticky top-20 z-30 shadow-sm backdrop-blur-md bg-white/95">
+      <section className="py-4 bg-white/95 border-b border-slate-200/80 sticky top-16 z-30 shadow-sm backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             
@@ -91,9 +91,9 @@ export const ServicesPage: React.FC = () => {
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition ${
+                  className={`px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${
                     selectedCategory === cat
-                      ? 'bg-navy-900 text-white shadow-sm'
+                      ? 'bg-[#090D16] text-white shadow-sm'
                       : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                   }`}
                 >
@@ -130,7 +130,7 @@ export const ServicesPage: React.FC = () => {
           {filteredServices.length === 0 && (
             <div className="text-center py-16 bg-white rounded-2xl border border-slate-200 p-8 max-w-md mx-auto">
               <Wrench className="w-12 h-12 text-slate-300 mx-auto mb-3" />
-              <h3 className="text-lg font-bold text-navy-900">No service matching "{searchQuery}"</h3>
+              <h3 className="text-lg font-bold text-[#0F172A] font-display">No service matching "{searchQuery}"</h3>
               <p className="text-xs text-slate-500 mt-1">
                 We handle virtually all mobile hardware & software issues. Chat with our technician directly!
               </p>
@@ -147,7 +147,7 @@ export const ServicesPage: React.FC = () => {
           )}
 
           {/* Bottom Repair Assurance Banner */}
-          <div className="mt-16 p-8 rounded-3xl bg-navy-900 text-white grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="mt-16 p-8 rounded-3xl bg-[#0B0F19] border border-white/[0.08] text-white grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="flex items-start space-x-3.5">
               <div className="w-10 h-10 rounded-xl bg-electric-500/20 text-electric-400 flex items-center justify-center shrink-0">
                 <ShieldCheck className="w-5 h-5" />

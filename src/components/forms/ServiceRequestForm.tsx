@@ -129,7 +129,7 @@ export const ServiceRequestForm: React.FC = () => {
         <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
           <CheckCircle className="w-8 h-8" />
         </div>
-        <h3 className="text-2xl font-bold text-navy-900">Service Request Initiated!</h3>
+        <h3 className="text-2xl font-bold text-[#0F172A] font-display">Service Request Initiated!</h3>
         <p className="text-sm text-slate-600 mt-2 leading-relaxed">
           Thank you <strong>{formData.customerName}</strong>. Your repair details have been prepared and sent via WhatsApp to Aslam Mobiles. Our technician will review your request and get back to you promptly.
         </p>
@@ -149,7 +149,7 @@ export const ServiceRequestForm: React.FC = () => {
                 additionalNotes: '',
               });
             }}
-            className="w-full sm:w-auto px-5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 bg-slate-100 hover:bg-slate-200 transition"
+            className="w-full sm:w-auto px-5 py-2.5 rounded-xl text-sm font-semibold text-[#0F172A] bg-slate-100 hover:bg-slate-200 transition"
           >
             Submit Another Request
           </button>
@@ -165,7 +165,7 @@ export const ServiceRequestForm: React.FC = () => {
           <Wrench className="w-4 h-4" />
           <span>Direct Repair Consultation</span>
         </div>
-        <h2 className="text-2xl font-black text-navy-900 mt-1">
+        <h2 className="text-2xl font-extrabold text-[#0F172A] mt-1 font-display">
           Request Mobile Service
         </h2>
         <p className="text-sm text-slate-500 mt-1">
@@ -369,7 +369,7 @@ export const ServiceRequestForm: React.FC = () => {
                 onClick={() => setFormData({ ...formData, preferredContactMethod: 'Phone Call' })}
                 className={`py-2.5 px-3 rounded-xl text-xs font-bold border flex items-center justify-center space-x-1.5 transition ${
                   formData.preferredContactMethod === 'Phone Call'
-                    ? 'bg-blue-50 text-blue-700 border-blue-300 ring-2 ring-blue-100'
+                    ? 'bg-indigo-50 text-indigo-700 border-indigo-300 ring-2 ring-indigo-100'
                     : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                 }`}
               >

@@ -48,16 +48,16 @@ export const Lightbox: React.FC<LightboxProps> = ({
       onClick={onClose}
     >
       <div 
-        className="relative max-w-5xl w-full bg-navy-950 border border-navy-800 rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]"
+        className="relative max-w-5xl w-full bg-[#0B0F19] border border-white/10 rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header bar */}
-        <div className="flex items-center justify-between p-4 border-b border-navy-800 bg-navy-900/60">
+        <div className="flex items-center justify-between p-4 border-b border-white/10 bg-white/[0.03]">
           <div>
             <div className="flex items-center space-x-2">
               <h3 className="text-white font-bold text-base md:text-lg">{title}</h3>
               {category && (
-                <span className="text-xs px-2.5 py-0.5 rounded-full bg-electric-500/20 text-electric-400 font-semibold border border-electric-500/30">
+                <span className="text-xs px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 font-semibold border border-indigo-400/30">
                   {category}
                 </span>
               )}
@@ -66,7 +66,7 @@ export const Lightbox: React.FC<LightboxProps> = ({
           </div>
           <button
             onClick={onClose}
-            className="p-2 rounded-xl bg-navy-800 text-slate-300 hover:text-white hover:bg-navy-700 transition"
+            className="p-2 rounded-xl bg-white/[0.08] text-slate-300 hover:text-white hover:bg-white/[0.15] transition"
             aria-label="Close image viewer"
           >
             <X className="w-5 h-5" />
@@ -89,7 +89,7 @@ export const Lightbox: React.FC<LightboxProps> = ({
           {hasPrev && onPrev && (
             <button
               onClick={onPrev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-navy-900/80 hover:bg-navy-800 text-white flex items-center justify-center backdrop-blur-sm border border-navy-700 transition shadow-lg"
+              className="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#0B0F19]/80 hover:bg-indigo-950 text-white flex items-center justify-center backdrop-blur-sm border border-white/15 transition shadow-lg"
               aria-label="Previous image"
             >
               <ChevronLeft className="w-6 h-6" />
@@ -99,7 +99,7 @@ export const Lightbox: React.FC<LightboxProps> = ({
           {hasNext && onNext && (
             <button
               onClick={onNext}
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-navy-900/80 hover:bg-navy-800 text-white flex items-center justify-center backdrop-blur-sm border border-navy-700 transition shadow-lg"
+              className="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#0B0F19]/80 hover:bg-indigo-950 text-white flex items-center justify-center backdrop-blur-sm border border-white/15 transition shadow-lg"
               aria-label="Next image"
             >
               <ChevronRight className="w-6 h-6" />

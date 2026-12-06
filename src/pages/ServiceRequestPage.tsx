@@ -15,23 +15,23 @@ export const ServiceRequestPage: React.FC = () => {
       />
 
       {/* Header */}
-      <section className="bg-navy-950 bg-tech-circuit text-white py-12 sm:py-16 border-b border-navy-800 relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyber-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+      <section className="bg-tech-circuit text-white py-12 sm:py-16 border-b border-white/[0.08] relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-72 bg-electric-500/15 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyber-cyan bg-cyber-cyan/10 px-3.5 py-1 rounded-full border border-cyber-cyan/30">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-cyber-cyan bg-white/[0.06] px-3.5 py-1.5 rounded-full border border-white/[0.12]">
               Fast Booking & Turnaround
             </span>
-            <span className="text-xs font-semibold text-slate-300 bg-navy-800/80 px-3.5 py-1 rounded-full border border-navy-700">
+            <span className="text-xs font-medium text-slate-300 bg-white/[0.04] px-3.5 py-1.5 rounded-full border border-white/[0.08]">
               📍 Workshop on ECR Road, Senthalaippattinam
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-white mt-3 tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 tracking-tight font-display">
             Mobile <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-electric-400">Service Request</span>
           </h1>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mt-2 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mt-3 leading-relaxed">
             Schedule a diagnostic checkup or repair consultation. Drop off at our ECR Road center or consult our technician directly.
           </p>
         </div>
@@ -51,7 +51,7 @@ export const ServiceRequestPage: React.FC = () => {
             <div className="lg:col-span-5 space-y-6">
               
               {/* Emergency Call Box */}
-              <div className="p-6 rounded-2xl bg-navy-900 text-white border border-navy-800 shadow-card">
+              <div className="p-6 rounded-2xl bg-[#090D16] text-white border border-white/[0.08] shadow-card">
                 <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-emerald-400">
                   <Phone className="w-4 h-4" />
                   <span>Immediate Phone Support</span>
@@ -60,17 +60,17 @@ export const ServiceRequestPage: React.FC = () => {
                 <p className="text-xs text-slate-300 mt-1 leading-relaxed">
                   If your phone is completely dead or you need immediate emergency repair, call our technician directly for instant triage:
                 </p>
-                <div className="mt-4 pt-3 border-t border-navy-800 space-y-2">
+                <div className="mt-4 pt-3 border-t border-white/10 space-y-2">
                   <a
                     href={`tel:${BUSINESS_CONFIG.phones.primary}`}
-                    className="flex items-center justify-between p-3 rounded-xl bg-navy-800 hover:bg-navy-700 transition"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 transition"
                   >
                     <span className="text-xs text-slate-300">Direct Call (Primary):</span>
                     <strong className="text-white text-sm">{BUSINESS_CONFIG.phones.primary}</strong>
                   </a>
                   <a
                     href={`tel:${BUSINESS_CONFIG.phones.secondary}`}
-                    className="flex items-center justify-between p-3 rounded-xl bg-navy-800 hover:bg-navy-700 transition"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 transition"
                   >
                     <span className="text-xs text-slate-300">Secondary Line:</span>
                     <strong className="text-white text-sm">{BUSINESS_CONFIG.phones.secondary}</strong>
@@ -79,8 +79,8 @@ export const ServiceRequestPage: React.FC = () => {
               </div>
 
               {/* Service Guidelines */}
-              <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-subtle space-y-4">
-                <h4 className="text-sm font-bold text-navy-900 uppercase tracking-wider">
+              <div className="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-subtle space-y-4">
+                <h4 className="text-sm font-bold text-[#090D16] uppercase tracking-wider font-display">
                   Important Repair Guidelines
                 </h4>
                 
@@ -105,10 +105,10 @@ export const ServiceRequestPage: React.FC = () => {
               </div>
 
               {/* Working Hours */}
-              <div className="p-5 rounded-2xl bg-slate-100/90 border border-slate-200 text-xs text-slate-700 space-y-1">
-                <div className="font-bold text-navy-900 flex items-center space-x-1.5">
+              <div className="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-subtle text-xs text-slate-700 space-y-1.5">
+                <div className="font-bold text-[#090D16] flex items-center space-x-1.5 font-display text-sm">
                   <Clock className="w-4 h-4 text-electric-600" />
-                  <span>Shop Timings:</span>
+                  <span>Shop Timings</span>
                 </div>
                 <div>{BUSINESS_CONFIG.workingHours.days}: {BUSINESS_CONFIG.workingHours.timings}</div>
                 <div>Sunday: {BUSINESS_CONFIG.workingHours.sunday}</div>
