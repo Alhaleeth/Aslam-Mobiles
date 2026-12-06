@@ -21,7 +21,17 @@ import { WhatsAppMessages, getWhatsAppUrl } from '../../utils/whatsapp';
 
 export const Navbar: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 24);
+    };
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   // Desktop navigation links
   const navLinks = [
@@ -66,9 +76,20 @@ export const Navbar: React.FC = () => {
 
   return (
     <>
-      <header className="sticky top-0 z-40 bg-white/90 backdrop-blur-2xl border-b border-slate-200/80 transition-all shadow-subtle">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16">
+      <header
+        className={`sticky top-0 z-40 transition-all duration-300 ${
+          isScrolled ? 'px-3 sm:px-6 pt-2.5 sm:pt-3' : 'px-0 pt-0'
+        }`}
+      >
+        <div
+          className={`transition-all duration-300 ${
+            isScrolled
+              ? 'max-w-6xl mx-auto bg-white/90 backdrop-blur-2xl border border-slate-200/80 rounded-full shadow-[0_12px_36px_-8px_rgba(9,19,22,0.14)] px-4 sm:px-6'
+              : 'w-full bg-white/95 backdrop-blur-xl border-b border-slate-100 shadow-subtle'
+          }`}
+        >
+          <div className={`${isScrolled ? 'w-full' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'}`}>
+            <div className={`flex items-center justify-between transition-all duration-300 ${isScrolled ? 'h-14 sm:h-16' : 'h-16 sm:h-[72px]'}`}>
             
             {/* 1. Brand Logo: Mobile & Laptop Responsive Alignment */}
             <Link 
@@ -79,30 +100,30 @@ export const Navbar: React.FC = () => {
               <img
                 src="/logo-icon.png"
                 alt="Aslam Mobiles Logo"
-                className="w-9 h-9 sm:w-10 sm:h-10 object-contain shrink-0 group-hover:scale-105 transition-transform duration-300"
+                className="w-8 h-8 sm:w-9 sm:h-9 object-contain shrink-0 group-hover:scale-105 transition-transform duration-300"
               />
               <div>
-                <span className="text-lg sm:text-xl font-extrabold tracking-tight text-[#0F172A] uppercase font-display leading-none block">
-                  ASLAM <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-700 to-teal-500">MOBILES</span>
+                <span className="text-base sm:text-xl font-extrabold tracking-tight text-[#0F172A] uppercase font-display leading-none block">
+                  ASLAM <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-700 to-emerald-500">MOBILES</span>
                 </span>
-                <p className="text-[9px] sm:text-[10px] text-slate-500 font-medium tracking-wider uppercase mt-0.5">
+                <p className="text-[9px] sm:text-[10px] text-slate-500 font-medium tracking-wider uppercase mt-0.5 hidden sm:block">
                   Sales • Service • Accessories
                 </p>
               </div>
             </Link>
 
-            {/* 2. Desktop Navigation: Clean Pill Container */}
-            <nav className="hidden lg:flex items-center gap-1 bg-slate-100/90 border border-slate-200/80 rounded-full px-1.5 py-1">
+            {/* 2. Desktop Navigation: Reference-Style Pill Container */}
+            <nav className="hidden lg:flex items-center gap-1 bg-slate-100/80 border border-slate-200/70 rounded-full p-1.5 shadow-subtle">
               {navLinks.map((link) => {
                 const isActive = location.pathname === link.path;
                 return (
                   <NavLink
                     key={link.path}
                     to={link.path}
-                    className={`px-3.5 py-1.5 rounded-full text-xs xl:text-sm font-medium transition-all duration-200 ${
+                    className={`px-4 py-1.5 rounded-full text-xs xl:text-sm transition-all duration-200 ${
                       isActive
-                        ? 'bg-gradient-to-r from-teal-700 to-teal-500 text-white font-semibold shadow-sm'
-                        : 'text-slate-600 hover:text-[#0F172A] hover:bg-white/80'
+                        ? 'bg-gradient-to-r from-teal-700 via-teal-600 to-emerald-500 text-white font-semibold shadow-md shadow-teal-600/25 px-5'
+                        : 'text-slate-800 hover:text-[#091316] hover:bg-white/75 font-medium'
                     }`}
                   >
                     {link.name}
@@ -115,7 +136,7 @@ export const Navbar: React.FC = () => {
             <div className="hidden lg:flex items-center space-x-3">
               <Link
                 to="/service-request"
-                className="inline-flex items-center space-x-2 px-4 py-2 rounded-full text-xs font-bold text-white bg-gradient-to-r from-teal-700 to-teal-500 hover:from-teal-600 hover:to-teal-400 shadow-md shadow-teal-600/20 transition-all hover:scale-[1.03] active:scale-95"
+                className="inline-flex items-center space-x-2 px-5 py-2 rounded-full text-xs font-bold text-white bg-gradient-to-r from-teal-700 via-teal-600 to-emerald-500 hover:from-teal-600 hover:to-emerald-400 shadow-md shadow-teal-600/25 transition-all hover:scale-[1.03] active:scale-95"
               >
                 <ClipboardList className="w-3.5 h-3.5 text-white" />
                 <span>Book Repair</span>
@@ -134,7 +155,7 @@ export const Navbar: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 rounded-xl text-slate-700 hover:text-[#0F172A] bg-slate-100 border border-slate-200 hover:border-teal-400 focus:outline-none transition active:scale-95"
+                className="p-2 rounded-full text-slate-700 hover:text-[#0F172A] bg-slate-100 border border-slate-200 hover:border-teal-400 focus:outline-none transition active:scale-95"
                 aria-label="Toggle navigation drawer"
                 aria-expanded={mobileMenuOpen}
               >
@@ -142,6 +163,7 @@ export const Navbar: React.FC = () => {
               </button>
             </div>
 
+            </div>
           </div>
         </div>
       </header>
